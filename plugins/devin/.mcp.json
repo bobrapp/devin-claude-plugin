@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "devin": {
+      "command": "node",
+      "args": ["${CLAUDE_PLUGIN_ROOT}/server/devin-mcp.mjs"],
+      "env": {
+        "DEVIN_API_KEY": "${DEVIN_API_KEY}",
+        "DEVIN_API_BASE": "${DEVIN_API_BASE:-https://api.devin.ai/v1}"
+      }
+    }
+  }
+}

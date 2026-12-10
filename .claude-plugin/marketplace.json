@@ -1,0 +1,11 @@
+{
+  "name": "devin-tools",
+  "owner": { "name": "Bob Rapp" },
+  "plugins": [
+    {
+      "name": "devin",
+      "source": "./plugins/devin",
+      "description": "Delegate tasks to Devin (Cognition) from Claude Code: start, monitor and message Devin sessions."
+    }
+  ]
+}
