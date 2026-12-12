@@ -2,6 +2,8 @@
 
 Delegate work to [Devin](https://devin.ai) from Claude Code.
 
+See the [changelog](CHANGELOG.md) for release notes.
+
 ## What's inside
 - **MCP server** (`server/devin-mcp.mjs`, zero dependencies, Node 18+): `devin_create_session`, `devin_get_session`, `devin_list_sessions`, `devin_send_message`.
 - **Slash commands**: `/devin <task>`, `/devin-status [session_id]`.
